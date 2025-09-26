@@ -1,8 +1,8 @@
 .{
     .name = .tardy,
-    .fingerprint = 0x36d7fa71822bdceb,
+    .fingerprint = 0x36d7fa7173a4db4e,
     .version = "0.3.0",
-    .minimum_zig_version = "0.14.0",
+    .minimum_zig_version = "0.14.1",
     .dependencies = .{},
 
     .paths = .{

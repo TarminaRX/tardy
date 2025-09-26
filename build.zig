@@ -1,7 +1,9 @@
 const std = @import("std");
 const builtin = @import("builtin");
 
-const zig_version = std.SemanticVersion{ .major = 0, .minor = 14, .patch = 0 };
+const AsyncKind = @import("src/aio/lib.zig").AsyncKind;
+
+const zig_version = std.SemanticVersion{ .major = 0, .minor = 14, .patch = 1 };
 
 comptime {
     // Compare versions while allowing different pre/patch metadata.
@@ -83,8 +85,6 @@ fn add_example(
     run_step.dependOn(&install_artifact.step);
     run_step.dependOn(&run_artifact.step);
 }
-
-const AsyncKind = @import("src/aio/lib.zig").AsyncKind;
 
 fn add_test(
     b: *std.Build,
